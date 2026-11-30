@@ -27,6 +27,19 @@
     "thumb_offset_ms": 8000
   },
   {
+    "id": "reel_pail_recap",
+    "platform": "instagram",
+    "type": "reel",
+    "send_at": "2026-12-01T12:30:00-08:00",
+    "caption": "15 CSUN students. Hundreds of kitchen pails. One Saturday in Granada Hills 🌱\n\nOn Nov 14, our volunteers set out from Bee Canyon Park and went door to door, right next to Sunshine Canyon Landfill. Every home got a free food-scrap pail and an organics recycling guide.\n\nWhy it matters: food scraps in a landfill break down into methane, a powerful greenhouse gas. In the green bin, they become compost instead. ♻️\n\n💚 Thank you to our volunteers, and to Republic Services, LA Sanitation & Environment, Council District 12, Sunshine Canyon Landfill, the SCL LEA, the SCL Community Advisory Committee and CSUN ARCS for making it happen.\n\nMissed this one? Follow @citizen.science.csun to hear about the next one first 👀\n\n🎵 Music: \"Carefree\" by Kevin MacLeod (incompetech.com), licensed under CC BY 4.0\n\n#CSUN #CitizenScience #Composting #FoodWaste #GranadaHills",
+    "collaborators": [
+      "csun.enviro",
+      "sustaincsun"
+    ],
+    "video": "queue/3dfbb355c7d66e26.enc",
+    "thumb_offset_ms": 7000
+  },
+  {
     "id": "fair_tomorrow",
     "platform": "discord",
     "send_at": "2026-10-05T18:00:00-07:00",
@@ -47,5 +60,13 @@
     "content": "@everyone 🌬️ **CS majors: want your code to help people breathe easier?**\nWoniya Wichoni (\"breath of life\") is an ARCS air quality project: environmental data for Indigenous community health, land and climate justice.\n\n💻 JavaScript · 🗄️ Databases · 🌐 Full-stack web · 🔀 Git/GitHub · 🔌 Embedded systems\n👉 **Apply:** https://docs.google.com/forms/d/e/1FAIpQLSd-SpIlUbohkeUxUMLtDnadX0obnUU2fJ8m4kinqk1bJasjMw/viewform\n❤️ Like & share today's reel: <https://www.instagram.com/citizen.science.csun/reels/>",
     "file": "queue/18aa36f73cb6067e.enc",
     "filename": "3_Fri-10-2_6PM_Woniya_21s_CTA.mp4"
+  },
+  {
+    "id": "pail_recap",
+    "platform": "discord",
+    "send_at": "2026-12-01T12:35:00-08:00",
+    "content": "@everyone 🪣 **The Pail Distribution recap is up!**\nOn Nov 14, 15 of us went door to door in Granada Hills with Republic Services, LA Sanitation and CD12 and handed out hundreds of food-scrap pails. Thank you to everyone who came out 💚\nWatch the full video and share it with a friend: <https://www.instagram.com/citizen.science.csun/reels/>",
+    "file": "queue/b732460348d0a06e.enc",
+    "filename": "PailRecap_Discord_12s.mp4"
   }
 ]
